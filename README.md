@@ -17,6 +17,17 @@ A taiHEN plugin for **Minecraft: PlayStation Vita Edition** that shows your arm 
 
 At startup the plugin checks it's running on exactly this version: module `Minecraft_Client`, NID `0x50974E2C`, plus the code it hooks. On any other version or region it does nothing, so it can't crash or damage a game it wasn't built for.
 
+### Other regions (EU, Japan): try it, no promises
+
+The plugin was only built and tested on the US release. You're welcome to try it on another region's copy:
+
+1. In `config.txt`, put your copy's game ID in place of `PCSE00491`. You can find it in VitaShell as the name of the game's folder in `ux0:app/`. Keep the `ur0:tai/handitems.suprx` line under it.
+2. Restart the Vita and load a world.
+
+If your region's game file is identical to the US one, which can happen when every region is on the same final update, the arm will show up. If it's different, the safety check keeps the plugin switched off and the game plays normally. Either way, nothing is changed or damaged.
+
+If it doesn't work on your region and you'd like it to, open an issue. A port needs that region's decrypted `eboot.bin`, which you can make from your own copy with FAGDec.
+
 ## Downloads
 
 Get them from the [Releases](../../releases) page. There are two builds, both named `handitems.suprx`:
